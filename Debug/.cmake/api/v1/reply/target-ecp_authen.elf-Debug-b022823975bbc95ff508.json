@@ -1,0 +1,3987 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "ecp_authen.elf"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"add_link_options",
+			"include",
+			"ENABLE_LANGUAGE",
+			"target_link_directories",
+			"target_link_libraries",
+			"target_include_directories",
+			"target_sources"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt",
+			"C:/nxp/sdk/PN7642_MCUXpresso_SDK_02-15-00_PUB/tools/cmake_toolchain_files/armgcc.cmake",
+			"Debug/CMakeFiles/4.0.3/CMakeSystem.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 49,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 18,
+				"parent" : 0
+			},
+			{
+				"file" : 2,
+				"parent" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 6,
+				"parent" : 3
+			},
+			{
+				"file" : 1,
+				"parent" : 4
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 58,
+				"parent" : 5
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 679,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 680,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 681,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 682,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 662,
+				"parent" : 0
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 508,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "   -fstack-usage  -D__NEWLIB__                -DSDK_DEBUGCONSOLE=0 -DSDK_USE_SYSCALL_STUB=0     -std=gnu99     -DCPU_PN7642EV     -DCPU_PN7642EV_cm33_nodsp     -DPH_OSAL_ENABLE_TRUSTZONE     -D__PN76XX__=1     -D__PN7642__=1     -DNXPBUILD_CUSTOMER_HEADER_INCLUDED     -DMCUXPRESSO_SDK     -DPH_OSAL_FREERTOS     -DSDK_OS_FREE_RTOS     -DconfigENABLE_TRUSTZONE=1     -DconfigRUN_FREERTOS_SECURE_ONLY=0     -DSEGGER_RTT_SECTION=\\\"._SEGGER_RTT\\\"     -DSEGGER_RTT_BUFFER_SECTION=\\\"._SEGGER_RTT_BUFFER\\\"     -DCR_INTEGER_PRINTF     -DPRINTF_FLOAT_ENABLE=0     -D__MCUXPRESSO     -D__USE_CMSIS     -DDEBUG     -DMBEDTLS_CONFIG_FILE=\\\"mbedtls_config_alt.h\\\"     -DMBEDTLS_ALLOW_PRIVATE_ACCESS     -DPHAPP_MAX_CT_SLOTS_SUPPORTED=0x01     -DPHAPP_CT_SLOT_NUM=0x02     -DNXPBUILD__PSP_SW_MODE_ENABLE     -O0     -fno-common     -fmerge-constants     -g3     -mcpu=cortex-m33+nodsp+nofp -ffunction-sections -fdata-sections -ffreestanding -fno-builtin -fomit-frame-pointer     -fstack-usage     -mcpu=cortex-m33+nodsp     -mthumb     -ffunction-sections     -fdata-sections "
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/source"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/components/DAL/inc"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/components/phOsal/inc"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/components/phOsal/src/Freertos"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/components/CLIF"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phNfcLib/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/drivers"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/device"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/utilities"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/device/hal_intfs/inc"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/freertos/freertos-kernel/include"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/secure"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/types"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/intfs"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phhalHw/src/PN76xx"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phhalHw/src/SamAV3/Utils"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phKeyStore/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phKeyStore/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phKeyStore/src/SamAV3"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phCryptoRng/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phCryptoRng/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phCryptoSym/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phCryptoSym/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phceT4T/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phceT4T/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phacDiscLoop/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalTop/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalT1T/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMful/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMful/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMful/src/Sam_NonX"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfNtag42XDna/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfNtag42XDna/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfdfLight/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfdfLight/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalVca/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalVca/src/Sam_NonX"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalVca/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phTMIUtils/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfpEVx/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfpEVx/src/Sam_NonX"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfpEVx/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfdf/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfdf/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfc/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfc/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalICode/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalICode/src/Sam_NonX"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalICode/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalFelica/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalFelica"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalI18000p3m3/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalI18000p3m3"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalEpcUid/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalEpcUid/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalSli15693/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalSli15693/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI14443p4mC/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI14443p4mC/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI18092mT/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI18092mT/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI18092mPI/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI18092mPI/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalFelica/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalFelica/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI14443p4/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI14443p4/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI14443p4a/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI14443p3b/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI14443p3b/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI14443p3a/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI14443p3a/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phnpSnep/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phnpSnep/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/components/DAL/src/SAM"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/components/DAL/src/SAM/TDA"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phTools/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phlnLlcp/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phlnLlcp/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI18000p3m3/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalI18000p3m3/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalMifare/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phpalMifare/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfdfEVx/src/Sw"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfdfEVx/src/Sam_NonX"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phalMfdfEVx/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/CMSIS"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/rtt/RTT"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/board"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/pnev7642fama/nfc_examples/NfcrdlibEx2_ECP"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/mbedtls/include"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/mbedtls/library"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpCtRdlib/comps/phpalCt/inc"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpCtRdlib/comps/phpalCt/src"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpCtRdlib/phhalCt/phhal_Lower"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpCtRdlib/phhalCt/phhal_upper"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/mbedcrypto/inc"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phCryptoRng/src/mBedTLS"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phCryptoSym/src/mBedTLS"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/source/nfc_comm"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/source/key_manager"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/source/nrf_comm"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/source/ota"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/source/picc_manager"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/source/device_manager"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/nxp/projects/ecp_authen/source/apple_pass_manager"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "/ecp_authen/mbedcrypto/inc"
+				}
+			],
+			"language" : "C",
+			"sourceIndexes" : 
+			[
+				50,
+				51,
+				52,
+				53,
+				54,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				73,
+				74,
+				75,
+				76,
+				77,
+				79,
+				80,
+				82,
+				83,
+				85,
+				86,
+				87,
+				88,
+				89,
+				91,
+				92,
+				94,
+				95,
+				97,
+				98,
+				100,
+				101,
+				103,
+				104,
+				106,
+				107,
+				109,
+				110,
+				112,
+				113,
+				115,
+				116,
+				117,
+				120,
+				122,
+				124,
+				126,
+				128,
+				130,
+				132,
+				134,
+				137,
+				140,
+				143,
+				146,
+				149,
+				152,
+				155,
+				157,
+				159,
+				160,
+				161,
+				162,
+				164,
+				166,
+				168,
+				171,
+				173,
+				175,
+				177,
+				179,
+				181,
+				183,
+				185,
+				187,
+				190,
+				193,
+				195,
+				197,
+				199,
+				201,
+				204,
+				206,
+				209,
+				211,
+				213,
+				215,
+				217,
+				219,
+				221,
+				223,
+				225,
+				227,
+				229,
+				231,
+				234,
+				236,
+				238,
+				241,
+				243,
+				245,
+				247,
+				249,
+				251,
+				253,
+				255,
+				257,
+				259,
+				261,
+				263,
+				265,
+				267,
+				269,
+				271,
+				273,
+				275,
+				277,
+				279,
+				281,
+				283,
+				285,
+				287,
+				289,
+				291,
+				293,
+				294,
+				296,
+				298,
+				300,
+				302,
+				305,
+				313,
+				315,
+				317,
+				318,
+				320,
+				322,
+				362,
+				364,
+				366,
+				368,
+				370,
+				372,
+				374,
+				376,
+				378,
+				379,
+				380,
+				381,
+				382,
+				383,
+				384,
+				385,
+				405,
+				406,
+				412,
+				413,
+				414,
+				415,
+				417,
+				419,
+				420,
+				423,
+				424,
+				426,
+				427,
+				429,
+				431,
+				435,
+				437,
+				439,
+				441,
+				443,
+				445,
+				447,
+				449,
+				451,
+				452,
+				455,
+				456,
+				457,
+				458,
+				459,
+				460,
+				461,
+				462,
+				463,
+				464,
+				465,
+				466,
+				467,
+				468,
+				469,
+				470
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "   -fstack-usage  -D__NEWLIB__                -mcpu=cortex-m33+nodsp     -mthumb     -ffunction-sections     -fdata-sections "
+				}
+			],
+			"language" : "ASM",
+			"sourceIndexes" : 
+			[
+				453
+			]
+		}
+	],
+	"id" : "ecp_authen.elf::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-fstack-usage  -D__NEWLIB__                -DSDK_DEBUGCONSOLE=0 -DSDK_USE_SYSCALL_STUB=0     -std=gnu99     -DCPU_PN7642EV     -DCPU_PN7642EV_cm33_nodsp     -DPH_OSAL_ENABLE_TRUSTZONE     -D__PN76XX__=1     -D__PN7642__=1     -DNXPBUILD_CUSTOMER_HEADER_INCLUDED     -DMCUXPRESSO_SDK     -DPH_OSAL_FREERTOS     -DSDK_OS_FREE_RTOS     -DconfigENABLE_TRUSTZONE=1     -DconfigRUN_FREERTOS_SECURE_ONLY=0     -DSEGGER_RTT_SECTION=\\\"._SEGGER_RTT\\\"     -DSEGGER_RTT_BUFFER_SECTION=\\\"._SEGGER_RTT_BUFFER\\\"     -DCR_INTEGER_PRINTF     -DPRINTF_FLOAT_ENABLE=0     -D__MCUXPRESSO     -D__USE_CMSIS     -DDEBUG     -DMBEDTLS_CONFIG_FILE=\\\"mbedtls_config_alt.h\\\"     -DMBEDTLS_ALLOW_PRIVATE_ACCESS     -DPHAPP_MAX_CT_SLOTS_SUPPORTED=0x01     -DPHAPP_CT_SLOT_NUM=0x02     -DNXPBUILD__PSP_SW_MODE_ENABLE     -O0     -fno-common     -fmerge-constants     -g3     -mcpu=cortex-m33+nodsp+nofp -ffunction-sections -fdata-sections -ffreestanding -fno-builtin -fomit-frame-pointer     -fstack-usage     -mcpu=cortex-m33+nodsp     -mthumb     -ffunction-sections     -fdata-sections",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "--specs=nano.specs     -nostdlib     -Xlinker     -no-warn-rwx-segments     -Xlinker     -Map=output.map     -Xlinker     --gc-sections     -Xlinker     -print-memory-usage     -Xlinker     --sort-section=alignment     -Xlinker     --cref     -mcpu=cortex-m33+nodsp     -mthumb     -T\"C:/nxp/projects/ecp_authen/ecp_authen_Debug.ld\"",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "-Wl,--no-warn-rwx-segments",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "-LC:\\nxp\\projects\\ecp_authen\\device\\hal_intfs\\lib",
+				"role" : "libraryPath"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "-Wl,--start-group",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 9,
+				"fragment" : "-lgcc -lc_nano -lm -lcr_newlib_semihost",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 9,
+				"fragment" : "-lintfs",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 10,
+				"fragment" : "-Wl,--end-group",
+				"role" : "libraries"
+			}
+		],
+		"language" : "C"
+	},
+	"name" : "ecp_authen.elf",
+	"nameOnDisk" : "ecp_authen.elf",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				55,
+				71,
+				72,
+				78,
+				81,
+				84,
+				90,
+				93,
+				96,
+				99,
+				102,
+				105,
+				108,
+				111,
+				114,
+				118,
+				119,
+				121,
+				123,
+				125,
+				127,
+				129,
+				131,
+				133,
+				135,
+				136,
+				138,
+				139,
+				141,
+				142,
+				144,
+				145,
+				147,
+				148,
+				150,
+				151,
+				153,
+				154,
+				156,
+				158,
+				163,
+				165,
+				167,
+				169,
+				170,
+				172,
+				174,
+				176,
+				178,
+				180,
+				182,
+				184,
+				186,
+				188,
+				189,
+				191,
+				192,
+				194,
+				196,
+				198,
+				200,
+				202,
+				203,
+				205,
+				207,
+				208,
+				210,
+				212,
+				214,
+				216,
+				218,
+				220,
+				222,
+				224,
+				226,
+				228,
+				230,
+				232,
+				233,
+				235,
+				237,
+				239,
+				240,
+				242,
+				244,
+				246,
+				248,
+				250,
+				252,
+				254,
+				256,
+				258,
+				260,
+				262,
+				264,
+				266,
+				268,
+				270,
+				272,
+				274,
+				276,
+				278,
+				280,
+				282,
+				284,
+				286,
+				288,
+				290,
+				292,
+				295,
+				297,
+				299,
+				301,
+				303,
+				304,
+				306,
+				307,
+				308,
+				309,
+				310,
+				311,
+				312,
+				314,
+				316,
+				319,
+				321,
+				323,
+				324,
+				325,
+				326,
+				327,
+				328,
+				329,
+				330,
+				331,
+				332,
+				333,
+				334,
+				335,
+				336,
+				337,
+				338,
+				339,
+				340,
+				341,
+				342,
+				343,
+				344,
+				345,
+				346,
+				347,
+				348,
+				349,
+				350,
+				351,
+				352,
+				353,
+				354,
+				355,
+				356,
+				357,
+				358,
+				359,
+				360,
+				361,
+				363,
+				365,
+				367,
+				369,
+				371,
+				373,
+				375,
+				377,
+				386,
+				387,
+				388,
+				389,
+				390,
+				391,
+				392,
+				393,
+				394,
+				395,
+				396,
+				397,
+				398,
+				399,
+				400,
+				401,
+				402,
+				403,
+				404,
+				407,
+				408,
+				409,
+				410,
+				411,
+				416,
+				418,
+				421,
+				422,
+				425,
+				428,
+				430,
+				432,
+				433,
+				434,
+				436,
+				438,
+				440,
+				442,
+				444,
+				446,
+				448,
+				450,
+				454,
+				471,
+				472,
+				473,
+				474,
+				475,
+				476,
+				477,
+				478,
+				479,
+				480,
+				481,
+				482,
+				483,
+				484,
+				485,
+				486,
+				487,
+				488
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				50,
+				51,
+				52,
+				53,
+				54,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				73,
+				74,
+				75,
+				76,
+				77,
+				79,
+				80,
+				82,
+				83,
+				85,
+				86,
+				87,
+				88,
+				89,
+				91,
+				92,
+				94,
+				95,
+				97,
+				98,
+				100,
+				101,
+				103,
+				104,
+				106,
+				107,
+				109,
+				110,
+				112,
+				113,
+				115,
+				116,
+				117,
+				120,
+				122,
+				124,
+				126,
+				128,
+				130,
+				132,
+				134,
+				137,
+				140,
+				143,
+				146,
+				149,
+				152,
+				155,
+				157,
+				159,
+				160,
+				161,
+				162,
+				164,
+				166,
+				168,
+				171,
+				173,
+				175,
+				177,
+				179,
+				181,
+				183,
+				185,
+				187,
+				190,
+				193,
+				195,
+				197,
+				199,
+				201,
+				204,
+				206,
+				209,
+				211,
+				213,
+				215,
+				217,
+				219,
+				221,
+				223,
+				225,
+				227,
+				229,
+				231,
+				234,
+				236,
+				238,
+				241,
+				243,
+				245,
+				247,
+				249,
+				251,
+				253,
+				255,
+				257,
+				259,
+				261,
+				263,
+				265,
+				267,
+				269,
+				271,
+				273,
+				275,
+				277,
+				279,
+				281,
+				283,
+				285,
+				287,
+				289,
+				291,
+				293,
+				294,
+				296,
+				298,
+				300,
+				302,
+				305,
+				313,
+				315,
+				317,
+				318,
+				320,
+				322,
+				362,
+				364,
+				366,
+				368,
+				370,
+				372,
+				374,
+				376,
+				378,
+				379,
+				380,
+				381,
+				382,
+				383,
+				384,
+				385,
+				405,
+				406,
+				412,
+				413,
+				414,
+				415,
+				417,
+				419,
+				420,
+				423,
+				424,
+				426,
+				427,
+				429,
+				431,
+				435,
+				437,
+				439,
+				441,
+				443,
+				445,
+				447,
+				449,
+				451,
+				452,
+				455,
+				456,
+				457,
+				458,
+				459,
+				460,
+				461,
+				462,
+				463,
+				464,
+				465,
+				466,
+				467,
+				468,
+				469,
+				470
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				453
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/tz_context.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/mpu_armv8.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/core_cm33.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/cmsis_version.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/cmsis_gcc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/cmsis_compiler.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/types/ph_TypeDefs.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/types/ph_Status.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/types/ph_RefDefs.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/types/ph_NxpBuild_Platform.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/types/ph_NxpBuild.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phTools.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phTMIUtils.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalSli15693.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalMifare.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalI18092mT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalI18092mPI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalI18000p3m3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalI14443p4mC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalI14443p4a.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalI14443p4.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalI14443p3b.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalI14443p3a.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalFelica.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phpalEpcUid.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phNxpNfcRdLib_Config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phnpSnep.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phNfcLib.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phlnLlcp.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phKeyStore.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phhalHw_SamAV3_Cmd.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phhalHw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phCryptoSym.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phCryptoRng.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phceT4T.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalVca.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalTop.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalT1T.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalMful.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalMfpEVx.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalMfNtag42XDna.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalMfdfLight.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalMfdfEVx.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalMfdf.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalMfc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalICode.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalI18000p3m3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phalFelica.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/phacDiscLoop.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/intfs/NxpNfcRdLib_Ver.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phTools/src/phTools_Q.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phTools/src/phTools.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phTMIUtils/src/phTMIUtils.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalSli15693/src/phpalSli15693.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mT/src/phpalI18092mT.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalMifare/src/phpalMifare_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalMifare/src/phpalMifare.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mPI/src/phpalI18092mPI.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4mC/src/phpalI14443p4mC.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI18000p3m3/src/phpalI18000p3m3.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4a/src/phpalI14443p4a.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4/src/phpalI14443p4.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p3b/src/phpalI14443p3b.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p3a/src/phpalI14443p3a.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalFelica/src/phpalFelica.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalEpcUid/src/phpalEpcUid.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phnpSnep/src/phnpSnep.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib_Utility.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib_MFUL.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib_MFDF.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib_MFC.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib_Initialization.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib_Initialization.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib_18000p3m3.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib_15693.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phNfcLib/src/phNfcLib.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/phlnLlcp.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/phKeyStore_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/phKeyStore.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/phhalHw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/phCryptoSym_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/phCryptoSym.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoRng/src/phCryptoRng.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalVca/src/phalVca_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalVca/src/phalVca_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalVca/src/phalVca.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phceT4T/src/phceT4T.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/phalTop.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalT1T/src/phalT1T.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/phalMfpEVx_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/phalMfpEVx_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/phalMfpEVx.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMful/src/phalMful_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMful/src/phalMful_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMful/src/phalMful.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfNtag42XDna/src/phalMfNtag42XDna_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfNtag42XDna/src/phalMfNtag42XDna_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfNtag42XDna/src/phalMfNtag42XDna.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdfLight/src/phalMfdfLight_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfLight/src/phalMfdfLight_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfLight/src/phalMfdfLight.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/phalMfdfEVx_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/phalMfdfEVx_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/phalMfdfEVx.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfc/src/phalMfc_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfc/src/phalMfc_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfc/src/phalMfc.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdf/src/phalMfdf_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdf/src/phalMfdf_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdf/src/phalMfdf.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalICode/src/phalICode_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalICode/src/phalICode_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalICode/src/phalICode.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalFelica/src/phalFelica_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalFelica/src/phalFelica.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalI18000p3m3/src/phalI18000p3m3.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/phacDiscLoop.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalSli15693/src/Sw/phpalSli15693_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalSli15693/src/Sw/phpalSli15693_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalSli15693/src/Sw/phpalSli15693_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mT/src/Sw/phpalI18092mT_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mT/src/Sw/phpalI18092mT_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mT/src/Sw/phpalI18092mT_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mT/src/Sw/phpalI18092mT_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalMifare/src/Sw/phpalMifare_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalMifare/src/Sw/phpalMifare_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mPI/src/Sw/phpalI18092mPI_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mPI/src/Sw/phpalI18092mPI_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mPI/src/Sw/phpalI18092mPI_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI18092mPI/src/Sw/phpalI18092mPI_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4mC/src/Sw/phpalI14443p4mC_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4mC/src/Sw/phpalI14443p4mC_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4mC/src/Sw/phpalI14443p4mC_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4mC/src/Sw/phpalI14443p4mC_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI18000p3m3/src/Sw/phpalI18000p3m3_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI18000p3m3/src/Sw/phpalI18000p3m3_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI18000p3m3/src/Sw/phpalI18000p3m3_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4a/src/Sw/phpalI14443p4a_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4a/src/Sw/phpalI14443p4a_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4a/src/Sw/phpalI14443p4a_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4/src/Sw/phpalI14443p4_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4/src/Sw/phpalI14443p4_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p4/src/Sw/phpalI14443p4_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p3b/src/Sw/phpalI14443p3b_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p3b/src/Sw/phpalI14443p3b_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p3b/src/Sw/phpalI14443p3b_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p3a/src/Sw/phpalI14443p3a_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p3a/src/Sw/phpalI14443p3a_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalI14443p3a/src/Sw/phpalI14443p3a_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalEpcUid/src/Sw/phpalEpcUid_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalEpcUid/src/Sw/phpalEpcUid_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalEpcUid/src/Sw/phpalEpcUid_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalFelica/src/Sw/phpalFelica_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phpalFelica/src/Sw/phpalFelica_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phpalFelica/src/Sw/phpalFelica_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phnpSnep/src/Sw/phnpSnep_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phnpSnep/src/Sw/phnpSnep_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Timers.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Timers.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Sw_Transport_Connectionless.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Sw_Transport_Connection.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Sw_Transport.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Sw_Mac.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Sw_Mac.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phlnLlcp/src/Sw/phlnLlcp_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/Sw/phKeyStore_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/Sw/phKeyStore_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/Sw/phKeyStore_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/SamAV3/phKeyStore_SamAV3_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/SamAV3/phKeyStore_SamAV3_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/SamAV3/phKeyStore_SamAV3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/SamAV3/phKeyStore_SamAV3.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/PN76XX/phKeyStore_PN76XX_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/PN76XX/phKeyStore_PN76XX_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/PN76XX/phKeyStore_PN76XX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phKeyStore/src/PN76XX/phKeyStore_PN76XX.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/PN76xx/phhalHw_PN76xx_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/PN76xx/phhalHw_PN76xx_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/PN76xx/phhalHw_PN76xx.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/PN76xx/phhalHw_PN76xx.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/SamAV3/phhalHw_SamAV3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/SamAV3/phhalHw_SamAV3.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw_Des_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw_Des.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw_Des.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw_Aes_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw_Aes.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw_Aes.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Lrp.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/Sw/phCryptoSym_Lrp.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/mBedTLS/phCryptoSym_mBedTLS_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/mBedTLS/phCryptoSym_mBedTLS_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/mBedTLS/phCryptoSym_mBedTLS.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoSym/src/mBedTLS/phCryptoSym_mBedTLS.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoRng/src/Sw/phCryptoRng_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoRng/src/Sw/phCryptoRng_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoRng/src/Sw/phCryptoRng_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phCryptoRng/src/mBedTLS/phCryptoRng_mBedTLS.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phCryptoRng/src/mBedTLS/phCryptoRng_mBedTLS.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalVca/src/Sw/phalVca_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalVca/src/Sw/phalVca_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalVca/src/Sw/phalVca_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phceT4T/src/Sw/phceT4T_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phceT4T/src/Sw/phceT4T_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phceT4T/src/Sw/phceT4T_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phceT4T/src/Sw/phceT4T_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalVca/src/Sam_NonX/phalVca_Sam_NonX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalVca/src/Sam_NonX/phalVca_Sam_NonX.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T5T.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T5T.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T4T.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T4T.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T3T.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T3T.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T2T.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T2T.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T1T.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_T1T.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_MfcTop.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw_Int_MfcTop.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalTop/src/Sw/phalTop_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalT1T/src/Sw/phalT1T_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalT1T/src/Sw/phalT1T_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/Sw/phalMfpEVx_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/Sw/phalMfpEVx_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/Sw/phalMfpEVx_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/Sam_NonX/phalMfpEVx_Sam_NonX_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/Sam_NonX/phalMfpEVx_Sam_NonX_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/Sam_NonX/phalMfpEVx_Sam_NonX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfpEVx/src/Sam_NonX/phalMfpEVx_Sam_NonX.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMful/src/Sam_NonX/phalMful_Sam_NonX_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMful/src/Sam_NonX/phalMful_Sam_NonX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMful/src/Sam_NonX/phalMful_Sam_NonX.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMful/src/Sw/phalMful_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMful/src/Sw/phalMful_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfNtag42XDna/src/Sw/phalMfNtag42XDna_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfNtag42XDna/src/Sw/phalMfNtag42XDna_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfNtag42XDna/src/Sw/phalMfNtag42XDna_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfNtag42XDna/src/Sw/phalMfNtag42XDna_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdfLight/src/Sw/phalMfdfLight_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfLight/src/Sw/phalMfdfLight_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdfLight/src/Sw/phalMfdfLight_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfLight/src/Sw/phalMfdfLight_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/Sw/phalMfdfEVx_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/Sw/phalMfdfEVx_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/Sw/phalMfdfEVx_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/Sw/phalMfdfEVx_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/Sam_NonX/phalMfdfEVx_Sam_NonX_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/Sam_NonX/phalMfdfEVx_Sam_NonX_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/Sam_NonX/phalMfdfEVx_Sam_NonX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdfEVx/src/Sam_NonX/phalMfdfEVx_Sam_NonX.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfc/src/Sw/phalMfc_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfc/src/Sw/phalMfc_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdf/src/Sw/phalMfdf_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdf/src/Sw/phalMfdf_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalMfdf/src/Sw/phalMfdf_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalMfdf/src/Sw/phalMfdf_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalICode/src/Sw/phalICode_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalICode/src/Sw/phalICode_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalICode/src/Sam_NonX/phalICode_Sam_NonX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalICode/src/Sam_NonX/phalICode_Sam_NonX.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalFelica/src/Sw/phalFelica_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalFelica/src/Sw/phalFelica_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalI18000p3m3/src/Sw/phalI18000p3m3_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalI18000p3m3/src/Sw/phalI18000p3m3_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phalI18000p3m3/src/Sw/phalI18000p3m3_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phalI18000p3m3/src/Sw/phalI18000p3m3_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_V.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_V.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_I18000p3m3.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_I18000p3m3.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_F.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_F.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_ECP.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_ECP.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_B.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_B.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_A.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int_A.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phacDiscLoop/src/Sw/phacDiscLoop_Sw.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/SamAV3/Utils/phhalHw_SamAV3_HcUtils.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/SamAV3/Utils/phhalHw_SamAV3_HcUtils.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/SamAV3/Commands/phhalHw_SamAV3_Cmd.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/SamAV3/HSM_AES/phhalHw_SamAV3_HSM_AES.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "NxpNfcRdlib/comps/phhalHw/src/SamAV3/HSM_AES/phhalHw_SamAV3_HSM_AES.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/pin_mux.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/pin_mux.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/clock_config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/clock_config.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/board.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/board.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/CLIF/Clif_Reg.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/CLIF/Clif.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "components/CLIF/Clif.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/phOsal/inc/phOsal_Config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/phOsal/inc/phOsal.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/DAL/inc/phDriver_Timer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/DAL/inc/phDriver_Gpio.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/DAL/inc/phDriver.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/DAL/inc/phbalReg.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/phOsal/src/Freertos/phOsal_Freertos.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "components/phOsal/src/Freertos/phOsal_Freertos.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/DAL/src/SAM/phbalReg_Sam_Int.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "components/DAL/src/SAM/phbalReg_Sam_Int.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/DAL/src/SAM/phbalReg_Sam.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "components/DAL/src/SAM/phbalReg_Sam.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "components/DAL/src/PN76xx/phDriver_PN76xx.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "components/DAL/src/SAM/TDA/phbalReg_Sam_TDA.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "components/DAL/src/SAM/TDA/phbalReg_Sam_TDA.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/system_PN7642.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "device/system_PN7642.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/PN7642_features.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/PN7642.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/fsl_device_registers.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_UtilsHelper.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Utilsalt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_UserAreaAdd.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_USB.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Testbus.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Status.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_SKM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Shaalt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Rsaalt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Rng.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Reg_Interface.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Pcrm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_OTPConfigs.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Flc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Eeprom.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Eddsaalt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Eccalt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_DL.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Desalt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_CT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_CryptoHelper.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Crypto.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_CRC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Cmacalt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_Clif.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_ChipInfo.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76_aesalt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76XX_Ver.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/PN76xx.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/ph_Registers.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/ph_DefaultConfig.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/ph_Datatypes.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/ph_Config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/Pcrm_Lp_Reg.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/hal_intfs/inc/Pcrm_Hp_Reg.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_spi_gpdma.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_spi_gpdma.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_spi.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_spi.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_power.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_power.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_gpt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_gpt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_gpio.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_gpio.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_gpdma.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_gpdma.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_common_arm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_common_arm.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_common.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_common.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_clock.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_clock.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/timers.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/tasks.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/stream_buffer.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/queue.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/list.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/event_groups.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/croutine.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/timers.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/task.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/stream_buffer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/stack_macros.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/StackMacros.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/semphr.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/queue.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/projdefs.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/portable.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/mpu_wrappers.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/mpu_prototypes.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/message_buffer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/list.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/freertos_tasks_c_additions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/FreeRTOS.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/event_groups.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/deprecated_definitions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/croutine.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/include/atomic.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/portable/MemMang/heap_4.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/portable/Common/mpu_wrappers.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/portable/GCC/ARM_CM33/secure/secure_init.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/portable/GCC/ARM_CM33/secure/secure_context.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portmacrocommon.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portmacro.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/port.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "rtt/Syscalls/SEGGER_RTT_Syscalls_GCC.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "rtt/RTT/SEGGER_RTT_printf.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "rtt/RTT/SEGGER_RTT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "rtt/RTT/SEGGER_RTT.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/SmartLock.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/SmartLock.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/semihost_hardfault.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/SEGGER_RTT_Conf.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/ph_NxpBuild_App.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/phFreeRTOSConfig.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/phApp_PN76XX_Init.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/phApp_Init.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/phApp_Init.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/phApp_Helper.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/NdefEx_helper.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/NdefEx_helper.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/NdefEx.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/NdefEx.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/mbedtls_config_alt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/FreeRTOSConfig.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/ApduEx.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/ApduEx.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/nrf_comm/nrf_comm_protocol.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/nrf_comm/nrf_comm_protocol.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/nrf_comm/nrf_comm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/nrf_comm/nrf_comm.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/picc_manager/picc_manager.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/picc_manager/picc_manager.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/ota/ota.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/ota/ota.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/key_manager/key_manager.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/key_manager/key_manager.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/device_manager/device_manager.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/device_manager/device_manager.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/apple_pass_manager/apple_pass_manager.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/apple_pass_manager/apple_pass_manager.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/nfc_comm/nfc_comm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/nfc_comm/nfc_comm.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "startup/startup_pn7642.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "utilities/fsl_memcpy.S",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "utilities/fsl_debug_console.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "utilities/fsl_debug_console.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "utilities/fsl_assert.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/sha_alt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/sha512_alt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/sha256_alt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/rsa_alt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/platform_util.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/platform.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/memory_buffer_alloc.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/eddsa_alt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/ecc_alt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/des_alt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/crypto_helper.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/cmac_alt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/bignum.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"compileGroupIndex" : 0,
+			"path" : "mbedcrypto/src/aes_alt.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/sha_alt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/sha512_alt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/sha256_alt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/rsa_alt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/private_access.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/platform_util.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/platform.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/memory_buffer_alloc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/error.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/eddsa_alt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/ecc_alt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/des_alt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/crypto_helper.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/common.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/cmac_alt.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/bignum.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "mbedcrypto/inc/aes_alt.h",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

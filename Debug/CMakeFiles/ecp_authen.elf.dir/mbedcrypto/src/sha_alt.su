@@ -1,0 +1,17 @@
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:80:5:mbedtls_SecureSha256_starts_ret	8	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:85:5:mbedtls_SecureSha256_update_ret	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:91:5:mbedtls_SecureSha256_finish_ret	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:96:5:mbedtls_SecureSha256	24	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:103:5:mbedtls_SecureSha512_starts_ret	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:108:5:mbedtls_SecureSha512_update_ret	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:114:5:mbedtls_SecureSha512_finish_ret	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:119:5:mbedtls_SecureSha512	24	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:127:6:mbedtls_md_init	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:132:6:mbedtls_md_free	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:137:5:mbedtls_md_hmac_starts	24	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:143:5:mbedtls_md_hmac_update	24	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:149:5:mbedtls_md_hmac_finish	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:155:5:mbedtls_md_hmac	48	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:171:5:mbedtls_hkdf_extract	48	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:186:5:mbedtls_hkdf_expand	48	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha_alt.c:201:5:mbedtls_hkdf	56	static

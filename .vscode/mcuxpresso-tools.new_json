@@ -1,0 +1,15 @@
+{
+  "version": "25.3",
+  "toolchainPath": "C:\\nxp\\toolchain\\arm-gnu-toolchain-13.2.Rel1-mingw-w64-i686-arm-none-eabi",
+  "linkedProjects": [],
+  "trustZoneType": "none",
+  "multicoreType": "none",
+  "projectType": "sdk-freestanding",
+  "sdk": {
+    "version": "2.15.000",
+    "boardId": "pnev7642fama",
+    "path": "c:\\nxp\\sdk\\PN7642_MCUXpresso_SDK_02-15-00_PUB",
+    "deviceId": "PN7642",
+    "coreId": "cm33_PN7642"
+  }
+}

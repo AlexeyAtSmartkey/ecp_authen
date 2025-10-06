@@ -1,0 +1,3 @@
+C:/nxp/projects/ecp_authen/source/device_manager/device_manager.c:12:6:DEVICE_MODE_set	16	static
+C:/nxp/projects/ecp_authen/source/device_manager/device_manager.c:31:19:DEVICE_MODE_get	0	static
+C:/nxp/projects/ecp_authen/source/device_manager/device_manager.c:37:20:DEVICE_STATUS_get	0	static

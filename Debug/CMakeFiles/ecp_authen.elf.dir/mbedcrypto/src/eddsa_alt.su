@@ -1,0 +1,5 @@
+C:/nxp/projects/ecp_authen/mbedcrypto/src/eddsa_alt.c:80:5:phmbedcrypto_EdDSA_KeyGen	48	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/eddsa_alt.c:96:5:phmbedcrypto_EdDSA_Sign	64	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/eddsa_alt.c:120:5:phmbedcrypto_EdDSA_Verify	56	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/eddsa_alt.c:134:5:phmbedcrypto_EdDSA_MontDhKeyGen	32	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/eddsa_alt.c:144:5:phmbedcrypto_EdDSA_MontDhKeyExchange	40	static

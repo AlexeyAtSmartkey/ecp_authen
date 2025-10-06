@@ -1,0 +1,6 @@
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha512_alt.c:80:6:mbedtls_sha512_init	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha512_alt.c:85:6:mbedtls_sha512_free	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha512_alt.c:90:5:mbedtls_sha512_starts_ret	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha512_alt.c:96:5:mbedtls_sha512_update_ret	24	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha512_alt.c:104:5:mbedtls_sha512_finish_ret	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/sha512_alt.c:111:5:mbedtls_sha512_ret	24	static

@@ -1,0 +1,6 @@
+C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phTMIUtils/src/phTMIUtils.c:29:12:phTMIUtils_Init	16	static
+C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phTMIUtils/src/phTMIUtils.c:50:12:phTMIUtils_ActivateTMICollection	8	static
+C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phTMIUtils/src/phTMIUtils.c:97:12:phTMIUtils_GetTMI	16	static
+C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phTMIUtils/src/phTMIUtils.c:111:12:phTMIUtils_CollectTMI	32	static
+C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phTMIUtils/src/phTMIUtils.c:184:12:phTMIUtils_SetConfig	16	static
+C:/nxp/projects/ecp_authen/NxpNfcRdlib/comps/phTMIUtils/src/phTMIUtils.c:206:12:phTMIUtils_GetConfig	16	static

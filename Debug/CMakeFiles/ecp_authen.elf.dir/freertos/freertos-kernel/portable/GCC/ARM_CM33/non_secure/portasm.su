@@ -1,0 +1,11 @@
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:43:6:vRestoreContextOfFirstTask	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:134:12:xIsPrivileged	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:153:6:vRaisePrivilege	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:168:6:vResetPrivilege	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:183:6:vStartFirstTask	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:207:10:ulSetInterruptMask	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:224:6:vClearInterruptMask	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:239:6:PendSV_Handler	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:423:6:SVC_Handler	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:442:6:vPortAllocateSecureContext	0	static
+C:/nxp/projects/ecp_authen/freertos/freertos-kernel/portable/GCC/ARM_CM33/non_secure/portasm.c:455:6:vPortFreeSecureContext	0	static

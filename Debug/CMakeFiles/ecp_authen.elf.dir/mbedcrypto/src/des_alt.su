@@ -1,0 +1,10 @@
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:82:6:mbedtls_des3_init	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:87:6:mbedtls_des3_free	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:92:5:mbedtls_des3_set2key_enc	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:99:5:mbedtls_des3_set2key_dec	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:106:5:mbedtls_des3_set3key_enc	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:113:5:mbedtls_des3_set3key_dec	16	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:120:5:mbedtls_des3_unloadkey	8	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:125:5:mbedtls_des3_crypt_ecb	24	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:132:5:mbedtls_des3_crypt_cbc	48	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/des_alt.c:150:5:mbedtls_des3_crypt_cbc_cmac	24	static

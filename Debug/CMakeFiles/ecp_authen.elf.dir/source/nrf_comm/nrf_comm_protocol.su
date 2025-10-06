@@ -1,0 +1,11 @@
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:49:6:NRF_COMM_PROTOCOL_init	16	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:82:6:nrfCommHeartbeatTask	16	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:96:6:NRF_COMM_PROTOCOL_DATA_send_sync	16	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:116:6:NRF_COMM_PROTOCOL_DATA_send	32	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:167:6:nrfCommDataExchangeTask	24	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:248:6:nrfWaitDataTxReady	8	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:260:20:NRF_COMM_PROTOCOL_IN_DATA_process	16	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:358:25:NRF_COMM_PROTOCOL_CRC16_calculate	16	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:375:6:NRF_COMM_ERROR_handle	0	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:381:6:NRF_COMM_RX_CMPLT_handle	8	static
+C:/nxp/projects/ecp_authen/source/nrf_comm/nrf_comm_protocol.c:387:6:NRF_COMM_TX_CMPLT_handle	8	static

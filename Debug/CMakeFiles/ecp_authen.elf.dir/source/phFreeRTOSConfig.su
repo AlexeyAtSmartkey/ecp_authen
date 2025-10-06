@@ -1,0 +1,4 @@
+C:/nxp/projects/ecp_authen/source/phFreeRTOSConfig.c:31:6:vApplicationStackOverflowHook	16	static
+C:/nxp/projects/ecp_authen/source/phFreeRTOSConfig.c:41:6:vApplicationGetIdleTaskMemory	16	static
+C:/nxp/projects/ecp_authen/source/phFreeRTOSConfig.c:68:6:vApplicationGetTimerTaskMemory	16	static
+C:/nxp/projects/ecp_authen/source/phFreeRTOSConfig.c:92:6:vApplicationMallocFailedHook	8	static

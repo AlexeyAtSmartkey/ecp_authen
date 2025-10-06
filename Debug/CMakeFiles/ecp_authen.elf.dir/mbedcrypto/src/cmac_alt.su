@@ -1,0 +1,5 @@
+C:/nxp/projects/ecp_authen/mbedcrypto/src/cmac_alt.c:79:5:mbedtls_cipher_cmac_starts	32	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/cmac_alt.c:92:5:mbedtls_cipher_cmac_update	32	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/cmac_alt.c:103:5:mbedtls_cipher_cmac_finish	24	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/cmac_alt.c:114:5:mbedtls_cipher_cmac_reset	24	static
+C:/nxp/projects/ecp_authen/mbedcrypto/src/cmac_alt.c:120:5:mbedtls_cipher_cmac	32	static

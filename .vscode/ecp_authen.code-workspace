@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"name": "ecp_authen",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"compare": "c",
+			"key_manager.h": "c"
+		}
+	}
+}

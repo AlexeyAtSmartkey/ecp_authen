@@ -1,0 +1,5 @@
+C:/nxp/projects/ecp_authen/source/nfc_comm/nfc_comm.c:200:12:NFC_COMM_init	48	static
+C:/nxp/projects/ecp_authen/source/nfc_comm/nfc_comm.c:267:6:ECP_Demo	24	static
+C:/nxp/projects/ecp_authen/source/nfc_comm/nfc_comm.c:327:12:ProcessGoogleWallet	80	static
+C:/nxp/projects/ecp_authen/source/nfc_comm/nfc_comm.c:437:17:ProcessDiscLoopStatus	40	static
+C:/nxp/projects/ecp_authen/source/nfc_comm/nfc_comm.c:719:19:LoadProfile	32	static

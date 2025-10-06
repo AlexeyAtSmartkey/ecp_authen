@@ -1,0 +1,3 @@
+C:/nxp/projects/ecp_authen/source/ota/ota.c:117:6:OTA_FRAME_REQUEST_send	40	static
+C:/nxp/projects/ecp_authen/source/ota/ota.c:155:24:OTA_FRAME_receive	32	static
+C:/nxp/projects/ecp_authen/source/ota/ota.c:48:21:OTA_start	24	static
